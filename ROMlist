@@ -6,6 +6,9 @@ ROM number  goes with   for module  size (K) socket function                    
 23-005ED                                512K        DECstation 5000/50 CPU module
                                                     KN04-AA
 
+23-011E8                                256k        DECstation 5000/240
+                                                    KN03-AA V5.1B
+
 23-015E8                                128K        MicroVAX III                      
                                                     KA655-A VMB Rev.5.3
                                                     See also 23-194/5E7
