@@ -3,6 +3,9 @@ ROM number  goes with   for module  size (K) socket function                    
 
 21-197E8                                128K        DSV11 Sync I/O ROM
 
+23-005ED                                512K        DECstation 5000/50 CPU module
+                                                    KN04-AA
+
 23-015E8                                128K        MicroVAX III                      
                                                     KA655-A VMB Rev.5.3
                                                     See also 23-194/5E7
@@ -14,6 +17,8 @@ ROM number  goes with   for module  size (K) socket function                    
 
 23-021E3    23-017E3	    	    	  4K	    VT18x "Robin" boot ROMs
     	    	    	    	    	    	    Version 2.1
+
+23-021E8                                128K        DECstation 5000/50 Mainboard
 
 23-031E2    032/33/34                     2K ROM0   Terminalboard ROM, VT100          
                                                     031/32/33/34 = VT100
