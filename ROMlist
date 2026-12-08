@@ -84,6 +84,16 @@ ROM number  goes with   for module  size (K) socket function                    
 
 23-061E8                                128K        KA41-E (VAXServer 3100) SCSI
 
+23-062E6    23-063E6    M7606            32K        MicroVAX II boot                  0
+                                                    (this one nearest centre of PCB)
+						    AC revision
+						    see also 110E6
+
+23-063E6    23-062E6    M7606            32K        MicroVAX II boot                  1
+                                                    (this one nearest edge of PCB)
+						    AC revision
+						    see also 111E6
+
 23-065L1                M7546                       E3 ROM on TQK50 Rev.J1,
     	    	    	    	    	    	    FC0 TQK50-R002         
 
@@ -151,11 +161,15 @@ ROM number  goes with   for module  size (K) socket function                    
 23-109E8    23-108E8                    128K        DECstation 3100                   0
                                                     KN01-V7.02
 
-23-110E6    23-111E6    M7606            32K        uVax2 boot                        0
+23-110E6    23-111E6    M7606            32K        MicroVAX II boot                  0
                                                     (this one nearest centre of PCB)
+						    A3, AF, and ET revisions
+						    see also 062E6
 
-23-111E6    23-110E6    M7606            32K        uVax2 boot                        1
+23-111E6    23-110E6    M7606            32K        MicroVAX II boot                  1
                                                     (this one nearest edge of PCB)
+						    A3, AF, and ET revisions
+						    see also 063E6
 
 23-111E8    23-112E8                    128K        VAXStation 3100                   0
                                                     KA43-A V1.0
